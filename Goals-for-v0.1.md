@@ -1,5 +1,3 @@
-# Alpha Release 0.1 - Readiness Checklist
-
 Tracking what must work before the official alpha. Grouped by priority.
 
 ## Tracked feature issues
