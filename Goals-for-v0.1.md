@@ -3,11 +3,11 @@ Tracking what must work before the official alpha. Grouped by priority.
 ## Tracked feature issues
 
 ### Application logging (do first - others depend on it)
-- [ ] Add `spatie/laravel-activitylog` (preferred over a hand-rolled trait)
-- [ ] Auto-log Eloquent model changes (create/update/delete)
-- [ ] Log user actions (login, PIREP file/accept/reject, invite redeem)
-- [ ] Add a `LOG_LEVEL` setting wired into `Setting::defaults()`, `/setup`, and admin settings
-- [ ] Admin-only view to browse the activity log
+- [x] Add `spatie/laravel-activitylog` (preferred over a hand-rolled trait)
+- [x] Auto-log Eloquent model changes (create/update/delete)
+- [x] Log user actions (login, PIREP file/accept/reject, invite redeem)
+- [x] Add a `LOG_LEVEL` setting wired into `Setting::defaults()`, `/setup`, and admin settings
+- [x] Admin-only view to browse the activity log
 
 ### Aircraft lifecycle (create / edit / deactivate)
 - [ ] Add an `active` boolean column + query scope (NOT SoftDeletes - old flights must still resolve the aircraft)
