@@ -46,9 +46,9 @@ Tracking what must work before the official alpha. Grouped by priority.
 - [ ] Manually confirm password reset (Fortify) delivers and completes
 
 ### Queue behavior
-- [ ] Decide: real queue worker in production vs keep `sync`
-- [ ] Ensure a slow/failing SMTP cannot hang PIREP filing (mail must not block the request)
-- [ ] Document the chosen queue setup for production
+- [x] Decide: real queue worker in production vs keep `sync`
+- [x] Ensure a slow/failing SMTP cannot hang PIREP filing (mail must not block the request)
+- [x] Document the chosen queue setup for production
 
 ### Account deletion (danger zone)
 - [ ] Replace the disabled placeholder with a working flow
