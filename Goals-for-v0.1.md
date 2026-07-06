@@ -10,11 +10,11 @@ Tracking what must work before the official alpha. Grouped by priority.
 - [x] Admin-only view to browse the activity log
 
 ### Aircraft lifecycle (create / edit / deactivate)
-- [ ] Add an `active` boolean column + query scope (NOT SoftDeletes - old flights must still resolve the aircraft)
-- [ ] "Deactivate" action on the edit view, separate from a normal save
-- [ ] Exclude inactive aircraft from the "pick aircraft" dropdown when filing a PIREP
-- [ ] Keep inactive aircraft visible/resolvable in historical flight rows
-- [ ] Log every activate/deactivate action
+- [x] Add an `active` boolean column + query scope (NOT SoftDeletes - old flights must still resolve the aircraft)
+- [x] "Deactivate" action on the edit view, separate from a normal save
+- [x] Exclude inactive aircraft from the "pick aircraft" dropdown when filing a PIREP
+- [x] Keep inactive aircraft visible/resolvable in historical flight rows
+- [x] Log every activate/deactivate action
 
 ### Aircraft screenshot storage
 - [ ] Choose storage disk (private vs public)
