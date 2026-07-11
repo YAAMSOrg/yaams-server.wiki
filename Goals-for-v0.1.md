@@ -1,37 +1,5 @@
 Tracking what must work before the official alpha. Grouped by priority.
 
-## Tracked feature issues
-
-### Application logging (do first - others depend on it)
-- [x] Add `spatie/laravel-activitylog` (preferred over a hand-rolled trait)
-- [x] Auto-log Eloquent model changes (create/update/delete)
-- [x] Log user actions (login, PIREP file/accept/reject, invite redeem)
-- [x] Add a `LOG_LEVEL` setting wired into `Setting::defaults()`, `/setup`, and admin settings
-- [x] Admin-only view to browse the activity log
-
-### Aircraft lifecycle (create / edit / deactivate)
-- [x] Add an `active` boolean column + query scope (NOT SoftDeletes - old flights must still resolve the aircraft)
-- [x] "Deactivate" action on the edit view, separate from a normal save
-- [x] Exclude inactive aircraft from the "pick aircraft" dropdown when filing a PIREP
-- [x] Keep inactive aircraft visible/resolvable in historical flight rows
-- [x] Log every activate/deactivate action
-
-### Aircraft screenshot storage
-- [ ] Choose storage disk (private vs public)
-- [ ] Server-side validation: `image`, dimensions, max file size
-- [ ] Re-encode on upload to strip EXIF / embedded payloads
-- [ ] Make limits (max resolution / size) settings-driven per the `Setting::` pattern
-- [ ] Display the screenshot in the aircraft detail/edit views
-
-### New flight fields
-- [ ] Migration for: landing rate (fpm), burned vs planned fuel, pilot CID (VATSIM/IVAO)
-- [ ] Optional fields: IATA delay codes, cost index
-- [ ] All new columns nullable so existing/seeded flights don't break
-- [ ] Validation on file (web + API)
-- [ ] Surface fields in the flight form, detail view, and `FlightResource`
-
-## Must-have before alpha (not yet tracked)
-
 ### Tests
 - [ ] Replace the default `ExampleTest` stubs with real coverage
 - [ ] Feature test: register -> email verify -> login
@@ -44,16 +12,6 @@ Tracking what must work before the official alpha. Grouped by priority.
 - [ ] `/setup` wizard captures and validates SMTP config
 - [ ] Manually confirm email verification delivers and completes
 - [ ] Manually confirm password reset (Fortify) delivers and completes
-
-### Queue behavior
-- [x] Decide: real queue worker in production vs keep `sync`
-- [x] Ensure a slow/failing SMTP cannot hang PIREP filing (mail must not block the request)
-- [x] Document the chosen queue setup for production
-
-### Account deletion (danger zone)
-- [ ] Replace the disabled placeholder with a working flow
-- [ ] Decide semantics: anonymize/deactivate vs hard-delete (flights reference the pilot)
-- [ ] Log the action
 
 ## Should-have before alpha
 
